@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pathways To Black Graduates</title>
+
+  <!-- Import a clean, modern font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ---------- GENERAL PAGE STYLES ---------- */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9fafb;
+      color: #111827;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ---------- HEADER SECTION ---------- */
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://www.shutterstock.com/image-photo/students-friends-group-laptop-laughing-600nw-2254314053.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-weight: 300;
+    }
+
+    /* ---------- MAIN CONTENT AREA ---------- */
+    .main {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    /* ---------- IMAGE STYLING ---------- */
+    .main img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      margin-bottom: 25px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .main img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    /* ---------- BUTTON STYLES ---------- */
+    .button-group {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+      transform: translateY(-3px);
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background-color: #1e293b;
+      color: #e5e7eb;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 15px;
+      margin-top: 40px;
+    }
+
+    /* ---------- MODAL POPUP ---------- */
+    .modal {
+      display: none; /* Hidden by default */
+      position: fixed;
+      z-index: 10;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    .modal-content {
+      background-color: #fff;
+      margin: 10% auto;
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 500px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      animation: fadeIn 0.3s ease;
+    }
+
+    .modal-content h2 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .close-btn {
+      color: #2563eb;
+      float: right;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .close-btn:hover {
+      color: #1d4ed8;
+    }
+
+    /* ---------- ANIMATION ---------- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ---------- HEADER ---------- -->
+  <header>
+    <h1>Pathways To Black Graduates</h1>
+    <p>Ignite Potential, Inspire Success</p>
+  </header>
+
+  <!-- ---------- MAIN CONTENT ---------- -->
+  <div class="main">
+    <img src="https://www.shutterstock.com/image-photo/students-friends-group-laptop-laughing-600nw-2254314053.jpg"
+         alt="African American graduates" />
+
+    <div class="button-group">
+      <button onclick="openModal('mission')">Mission Statement</button>
+      <button onclick="openModal('goal')">My Goal</button>
+      <button onclick="openModal('solution')">My Solution</button>
+    </div>
+  </div>
+
+  <!-- ---------- FOOTER ---------- -->
+  <footer>
+    &copy; 2025 Pathways To Black Graduates. All rights reserved.
+  </footer>
+
+  <!-- ---------- POPUP MODAL ---------- -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <!-- ---------- SCRIPT FOR MODAL FUNCTIONALITY ---------- -->
+  <script>
+    function openModal(type) {
+      const modal = document.getElementById("infoModal");
+      const title = document.getElementById("modalTitle");
+      const text = document.getElementById("modalText");
+
+      if (type === "mission") {
+        title.innerText = "Mission Statement";
+        text.innerText = "Pathways to Black Graduates (PBG) supports Black students in overcoming challenges that can prevent them from attending college. We aim to ignite potential and inspire success.";
+      } else if (type === "goal") {
+        title.innerText = "My Goal";
+        text.innerText = "Our goal is to help Black students access education and achieve their dreams. With only about 34% attending college, PBG works to change that through support and awareness.";
+      } else if (type === "solution") {
+        title.innerText = "My Solution";
+        text.innerText = "PBG connects with students through mentorship programs and alumni networks. By sharing real experiences and encouragement, we aim to motivate students to stay on their academic path and pursue higher education.";
+      }
+
+      modal.style.display = "block";
+    }
+
+    function closeModal() {
+      document.getElementById("infoModal").style.display = "none";
+    }
+
+    // Close modal if user clicks outside of the content box
+    window.onclick = function(event) {
+      const modal = document.getElementById("infoModal");
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    }
+    
+  </script>
+
+</body>
+</html>

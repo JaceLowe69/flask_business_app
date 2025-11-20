@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PBG | Our Programs</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9fafb;
+      color: #111827;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #2563eb;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .programs {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 50px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .program-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .program-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .program-card h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .program-card p {
+      color: #374151;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      background-color: #eff6ff;
+      border-left: 5px solid #2563eb;
+      padding: 20px;
+      margin: 40px auto;
+      border-radius: 10px;
+      max-width: 800px;
+      font-style: italic;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #1e293b;
+      color: #e5e7eb;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 15px;
+      margin-top: 40px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background-color: #2563eb;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 30px auto;
+      transition: background 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Our Programs</h1>
+    <p>Empowering Black students through mentorship, education, and opportunity.</p>
+  </header>
+
+  <main>
+    <section class="programs">
+      <div class="program-card">
+        <h3>College Readiness Workshops</h3>
+        <p>We provide hands-on sessions to help high school students understand the college application process, financial aid, and scholarship opportunities. These workshops are designed to make higher education more accessible and less intimidating.</p>
+      </div>
+
+      <div class="program-card">
+        <h3>Mentorship Network</h3>
+        <p>Students are paired with mentors — including current college students and professionals — who offer academic guidance, career advice, and personal support. Our mentors help students stay focused and confident in their educational goals.</p>
+      </div>
+
+      <div class="program-card">
+        <h3>Community Outreach</h3>
+        <p>Pathways to Black Graduates partners with local schools, community centers, and families to host events that celebrate academic success and share information about educational opportunities for Black youth.</p>
+      </div>
+
+      <div class="program-card">
+        <h3>Scholarship Support</h3>
+        <p>We help students locate and apply for scholarships that match their interests and achievements. PBG aims to reduce financial barriers that prevent talented students from pursuing higher education.</p>
+      </div>
+    </section>
+
+    <div class="highlight">
+      “When Black students are given mentorship and access to information, they don’t just attend college — they thrive there.”
+    </div>
+
+    <div style="text-align:center;">
+      <a href="index.html" class="back-btn">← Back to Home</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Pathways To Black Graduates. All rights reserved.
+  </footer>
+
+</body>
+</html>
